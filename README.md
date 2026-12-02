@@ -1,62 +1,49 @@
-<div align="center">
-
-<img src="./profile.svg" alt="Deepak Raj JS - Software Developer, Freelancer, ECE Student, Open to Work" width="340" />
-
-<h1>Hi 👋, I'm Deepak Raj JS</h1>
-
-<h2>
+<img align="right" src="./profile.svg" alt="Deepak Raj JS - Software Developer, Freelancer, ECE Student, Open to Work" width="340" />
+<img src="./name.svg" alt="Hi, I'm Deepak Raj JS" width="480" />
+<p>
 A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring opportunities across software, AI, and core engineering, while turning ideas into practical solutions through technology.
-</h2>
-
-</div>
-
+</p>
+<br clear="right"/>
 ---
-
+ 
 ### 🛠️ Tech Stack
 <br clear="both">
-
 <div align="center">
-
-
+ 
 ### Languages & Frameworks
 <img src="https://skillicons.dev/icons?i=py,c,js,html,css,react,supabase,firebase,aws,azure,vercel,opencv&theme=dark" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/ML-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/NLP-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/CV-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/OCR-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/MediaPipe-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=1a1b27" />
-
-
+ 
 ### Tools & Platforms
 <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,figma,linux&theme=dark" /> <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" /> <img src="https://cdn.simpleicons.org/snowflake/29B5D5" height="48" alt="Snowflake" />
 <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/OpenCode-6E7681?style=for-the-badge&labelColor=1a1b27" />
-
+ 
 <img align="center" height="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"  />
 </div>
-
-
+ 
 ---
-
+ 
 ## 📈 Contribution Activity
-
+ 
 ![deepakrajjs-29's Streak](https://streak-stats.demolab.com?user=deepakrajjs-29&theme=midnight-purple&hide_border=true)
 ![deepakrajjs-29's Stats](https://github-stats-extended.vercel.app/api?username=deepakrajjs-29&theme=midnight-purple&show_icons=true&hide_border=true&count_private=true)
 ![deepakrajjs-29's Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=deepakrajjs-29&theme=midnight-purple&show_icons=true&hide_border=true&layout=compact)
-
-
+ 
+ 
 ---
-
+ 
 ## 🖥️ GitHub Profile 3D Contrib
-
+ 
 <div align="center">
-
 ![](./profile-3d-contrib/profile-night-view.svg)
-
+ 
 </div>
-
-
+ 
 ---
-
+ 
 ## 🏆 Certifications Gallery
-
+ 
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="20%" valign="top">
@@ -167,16 +154,13 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
     </td>
   </tr>
 </table>
-
 <i>Click any card to open full certificate</i>
-
+ 
 </div>
-
-
+ 
 ## 📫 Let's Connect
-
+ 
 <div align="center">
-
 <table>
 <tr>
 <td align="center" width="25%">
@@ -209,21 +193,18 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 </td>
 </tr>
 </table>
-
 </div>
-
-
+ 
 ---
-
-
+ 
+ 
 <div align="center">
-
 ### 💡 *"I’m not trying to stay ahead of AI; I’m learning how to move forward with it."*
-
+ 
 ![Profile Views](https://komarev.com/ghpvc/?username=deepakrajjs-29&color=FF006E&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub Followers](https://img.shields.io/github/followers/deepakrajjs-29?style=for-the-badge&color=FF006E&labelColor=1a1b27)
 ![GitHub Stars](https://img.shields.io/github/stars/deepakrajjs-29?style=for-the-badge&color=FF006E&labelColor=1a1b27)
-
+ 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepakrajjs-29/deepakrajjs-29/output/pacman-contribution-graph-dark.svg">
@@ -231,7 +212,7 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
     <img src="https://raw.githubusercontent.com/deepakrajjs-29/deepakrajjs-29/output/pacman-contribution-graph.svg" alt="pacman animation">
   </picture>
 </p>
-
 <sub>⭐️ From [deepakrajjs-29](https://github.com/deepakrajjs-29) with 💙</sub>
-
+ 
 </div>
+ 
