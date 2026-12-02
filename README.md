@@ -4,6 +4,7 @@
 A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring opportunities across software, AI, and core engineering, while turning ideas into practical solutions through technology.
 </p>
 <br clear="right"/>
+
 ---
  
 ### 🛠️ Tech Stack
@@ -31,16 +32,15 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
  
  
 ---
- 
+
 ## 🖥️ GitHub Profile 3D Contrib
- 
+
 <div align="center">
+
 ![](./profile-3d-contrib/profile-night-view.svg)
- 
-</div>
- 
----
- 
+
+</div> 
+
 ## 🏆 Certifications Gallery
  
 <div align="center">
