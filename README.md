@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile.svg" alt="Deepak Raj JS - Software Developer, Freelancer, ECE Student, Open to Work" width="340" />
+<img src="./profile.svg" alt="Deepak Raj JS - Software Developer, Freelancer, ECE Student, Open to Work" width="340" />
 
 <h1>Hi 👋, I'm Deepak Raj JS</h1>
 
