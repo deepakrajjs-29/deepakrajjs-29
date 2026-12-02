@@ -1,7 +1,18 @@
-<h1 align="left">Hi 👋, I'm Deepak Raj JS </h1><h2 align="left">
-A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring opportunities across software, AI, and core engineering, while turning ideas into practical solutions through technology. </h2>
- 
-### 🛠️ Tech Stack   
+<div align="center">
+
+<img src="./assets/profile.svg" alt="Deepak Raj JS - Software Developer, Freelancer, ECE Student, Open to Work" width="340" />
+
+<h1>Hi 👋, I'm Deepak Raj JS</h1>
+
+<h2>
+A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring opportunities across software, AI, and core engineering, while turning ideas into practical solutions through technology.
+</h2>
+
+</div>
+
+---
+
+### 🛠️ Tech Stack
 <br clear="both">
 
 <div align="center">
@@ -12,7 +23,7 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/ML-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/NLP-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/CV-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/OCR-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/MediaPipe-6E56CF?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=1a1b27" />
 
 
-### Tools & Platforms  
+### Tools & Platforms
 <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,figma,linux&theme=dark" /> <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" /> <img src="https://cdn.simpleicons.org/snowflake/29B5D5" height="48" alt="Snowflake" />
 <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&labelColor=1a1b27" /> <img src="https://img.shields.io/badge/OpenCode-6E7681?style=for-the-badge&labelColor=1a1b27" />
 
@@ -21,14 +32,12 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 
 
 ---
+
 ## 📈 Contribution Activity
+
 ![deepakrajjs-29's Streak](https://streak-stats.demolab.com?user=deepakrajjs-29&theme=midnight-purple&hide_border=true)
 ![deepakrajjs-29's Stats](https://github-stats-extended.vercel.app/api?username=deepakrajjs-29&theme=midnight-purple&show_icons=true&hide_border=true&count_private=true)
 ![deepakrajjs-29's Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=deepakrajjs-29&theme=midnight-purple&show_icons=true&hide_border=true&layout=compact)
-
-
-###
-<td width="50%" valign="top">
 
 
 ---
@@ -37,7 +46,6 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 
 <div align="center">
 
-
 ![](./profile-3d-contrib/profile-night-view.svg)
 
 </div>
@@ -45,14 +53,7 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 
 ---
 
-
-###
-
-
- 
 ## 🏆 Certifications Gallery
-
-
 
 <div align="center">
 
@@ -172,13 +173,9 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 </div>
 
 
-
-
 ## 📫 Let's Connect
 
-
 <div align="center">
-
 
 <table>
 <tr>
@@ -213,7 +210,6 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 </tr>
 </table>
 
-
 </div>
 
 
@@ -222,9 +218,7 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 
 <div align="center">
 
-
 ### 💡 *"I’m not trying to stay ahead of AI; I’m learning how to move forward with it."*
-
 
 ![Profile Views](https://komarev.com/ghpvc/?username=deepakrajjs-29&color=FF006E&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub Followers](https://img.shields.io/github/followers/deepakrajjs-29?style=for-the-badge&color=FF006E&labelColor=1a1b27)
@@ -238,5 +232,6 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
   </picture>
 </p>
 
-
 <sub>⭐️ From [deepakrajjs-29](https://github.com/deepakrajjs-29) with 💙</sub>
+
+</div>
