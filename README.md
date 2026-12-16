@@ -1,5 +1,5 @@
 <img align="right" src="./profile.svg" alt="Deepak Raj JS - Software Developer, Freelancer, ECE Student, Open to Work" width="340" />
-<img src="./name.svg" alt="Hi, I'm Deepak Raj JS" width="480" />
+<img src="./name.svg?v=3" alt="Hi, I'm Deepak Raj JS" width="480" />
 <p>
 A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring opportunities across software, AI, and core engineering, while turning ideas into practical solutions through technology.
 </p>
