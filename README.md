@@ -159,7 +159,11 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 </div>
  
 ## 📫 Let's Connect
- 
+
+ <div align="center">
+  <img src="./herobanner_DJ.gif" alt="Deepak Raj JS hero banner" width="100%"/>
+</div>
+
 <div align="center">
 <table>
 <tr>
@@ -199,7 +203,7 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
  
  
 <div align="center">
-### 💡 *"I’m not trying to stay ahead of AI; I’m learning how to move forward with it."*
+💡 *"I’m not trying to stay ahead of AI; I’m learning how to move forward with it."*
  
 ![Profile Views](https://komarev.com/ghpvc/?username=deepakrajjs-29&color=FF006E&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub Followers](https://img.shields.io/github/followers/deepakrajjs-29?style=for-the-badge&color=FF006E&labelColor=1a1b27)
