@@ -1,8 +1,9 @@
 <img src="./name.svg?v=3" alt="Hi, I'm Deepak Raj JS" width="100%" />
-<p>
-A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring opportunities across software, AI, and core engineering, while turning ideas into practical solutions through technology.
-</p>
-<br clear="right"/>
+<h3 align="center">
+A final-year ECE student, freelancer, and 💙 Open Source Contributor<br>
+exploring opportunities across software, AI, and core engineering,<br>
+while turning ideas into practical solutions through technology.
+</h3>
 
 ---
  
