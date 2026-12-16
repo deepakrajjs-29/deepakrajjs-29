@@ -168,7 +168,7 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
 <table>
 <tr>
 <td align="center" width="25%">
-<a href="https://www.linkedin.com/in/deepak-raj-js-snsinstitutions/">
+<a href="https://www.linkedin.com/in/deepak-raj-js/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" width="100%"/>
 </a>
 <br>
