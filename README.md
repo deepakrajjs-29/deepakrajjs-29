@@ -160,8 +160,8 @@ A final-year ECE student, freelancer, and 💙 Open Source Contributor exploring
  
 ## 📫 Let's Connect
 
- <div align="center">
-  <img src="./herobanner_DJ.gif" alt="Deepak Raj JS hero banner" width="100%"/>
+<div align="center">
+  <img src="./herobanner_DJ_small.gif" alt="Deepak Raj JS hero banner" width="100%"/>
 </div>
 
 <div align="center">
