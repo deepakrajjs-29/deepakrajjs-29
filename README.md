@@ -33,14 +33,6 @@ while turning ideas into practical solutions through technology.
  
 ---
 
-## 🖥️ GitHub Profile 3D Contrib
-
-<div align="center">
-
-![](./profile-3d-contrib/profile-night-view.svg)
-
-</div> 
-
 ## 🏆 Certifications Gallery
  
 <div align="center">
